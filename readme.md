@@ -24,7 +24,7 @@ Several additional notes for consideration:
 -   Please wait for the GLIMPSE-v*.*.zip file to fully download before unzipping.
 -   Some Windows computers automatically disable execution rights for downloaded EXE and BAT files. Double-clicking will bring up a warning window. Click on the "More Info" button, which will reveal a "Run Anyway" button. This will change the permissions and allow you to execute that file. Alternatively, on some computers, you may need to right-click on the file and choose to unblock it.
 -   When naming folders, scenarios, and scenario components, please use alpha-numerical characters, as well as "\_" or "-". Spaces or special characters such as "\>", "", "%", or "\$" may cause problems when the GLIMPSE software parses the text.
--   Windows limits file paths to 256 characters. Because GLIMPSE and GCAM involve many nested folders, some users have experienced problems when installing GLIMPSE to a folder that has a long path. We recommend installing in a location such as C:\Projects\GLIMPSE or C:\Users\USERNAME\local\_folder to avoid this problem.\
+-   Windows limits file paths to 256 characters. Because GLIMPSE and GCAM involve many nested folders, some users have experienced problems when installing GLIMPSE to a folder that has a long path. We recommend installing in a location such as C:\Projects\GLIMPSE or C:\Users\USERNAME\local\_folder to avoid this problem.
 -   As indicated in the Users' Guide, please do not install GLIMPSE to a location that is continuously backed up, such as OneDrive, as this may lead to model execution and synchronization issues.
 -   The Contrib folder includes files that exceed GitHub size limits if it is unzipped. Unzip this folder after downloading to have access to its contents.
 
