@@ -4,13 +4,13 @@
 
 GLIMPSE (GCAM Long-term Interactive Multi-Pollutant Scenario Evaluator; <https://epa.gov/glimpse>) is a graphical user interface for GCAM (Global Change Analysis Model; <https://github.com/JGCRI/gcam-core>), and open-source human-Earth systems model. GCAM is not itself an EPA product. GCAM development is organized by the Joint Global Change Research Institute (JGCRI; <https://www.pnnl.gov/jgcri>).
 
-After the initial version of EPA's GLIMPSE was made open source, the more advanced GLIMPSE-CE version has been developed outside of the agency. It runs based on the latest GCAM and provides Linux versions compatible with Ubuntu Linux operating systems.
+After the initial version of EPA's GLIMPSE was made open source, the more advanced [GLIMPSE-CE](https://github.com/DLoughlin/GLIMPSE-CE) version has been developed outside of the agency. It runs based on the latest GCAM and provides Linux versions compatible with Ubuntu Linux operating systems.
 
 Please note: EPA's GLIMPSE is a separate project from PNNL's GLIMPSE, which is a tool for visualizing power grids and not related to GCAM or integrated assessment modeling.
 
 ## Requirements
 
-We recommend installation on computers with 20 GB of RAM or more and with more than 100 GB of free hard disk space. GLIMPSE consists of two major components: the GLIMPSE-ScenarioBuilder and the GLIMPSE-ModelInterface. The GLIMPSE-ScenarioBuilder currently requires Windows 10 or Windows 11. A Linux version is also available at GLIMPSE-CE GitHub (<https://github.com/DLoughlin/GLIMPSE-CE>). The GLIMPSE-ModelInterface can be used independently and has been successfully tested on Mac and Linux operating systems.
+We recommend installation on computers with 20 GB of RAM or more and with more than 100 GB of free hard disk space. GLIMPSE consists of two major components: the GLIMPSE-ScenarioBuilder and the GLIMPSE-ModelInterface. The GLIMPSE-ScenarioBuilder currently requires Windows 10 or Windows 11. A Linux version is also available at [GLIMPSE-CE GitHub](https://github.com/DLoughlin/GLIMPSE-CE). The GLIMPSE-ModelInterface can be used independently and has been successfully tested on Mac and Linux operating systems.
 
 ## Important information
 
@@ -35,7 +35,7 @@ Several additional notes for consideration:
 
 ## For more information and to keep up with GLIMPSE developments
 
-For more information about GLIMPSE, please see the EPA website <https://epa.gov/glimpse>. You can also receive periodic updates about GLIMPSE by subscribing to the glimpse-news listserv by emailing [glimpse-news-subscribe\@lists.epa.gov](mailto:glimpse-news-subscribe@lists.epa.gov){.email}. You will receive a confirmation email to which a response is needed.
+For more information about GLIMPSE, please see the EPA website <https://epa.gov/glimpse>. You can also reach out to EPA's GLIMPSE team by email at [glimpse\@epa.gov](mailto:glimpse@epa.gov).
 
 # EPA Open Source Reference
 
